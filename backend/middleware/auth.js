@@ -1,4 +1,5 @@
 import session from "express-session";
+import MongoStore from "connect-mongo";
 
 export const sessionMiddleware = session({
   secret: process.env.SESSION_SECRET || "equipment-tracker-secret",
@@ -6,7 +7,8 @@ export const sessionMiddleware = session({
   saveUninitialized: false,
   cookie: {
     httpOnly: true,
-    maxAge: 8 * 60 * 60 * 1000,
+    sameSite: "lax",
+    maxAge: 8 * 60 * 60 * 1000, // 8 hours
   },
 });
 
