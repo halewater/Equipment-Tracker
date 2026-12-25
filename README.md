@@ -6,16 +6,16 @@ other open tabs right away (Socket.IO).
 
 ## Running it
 
-You need Node and a MongoDB server running locally.
+You need Node and a MongoDB server running locally and Also MongoDB ATLAS to run outside local server.
 
 Backend (port 5000):
 
 ```bash
 cd backend
 npm install
-cp .env.example .env
 npm run dev
 ```
+also create .env
 
 Frontend (port 5173), in a second terminal:
 
