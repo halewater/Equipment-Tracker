@@ -25,7 +25,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173 and log in with `admin` / `password`.
+Then open http://localhost:5173 and log in with `admin` / `password` (password is the password).
 
 The login, database URL and session secret are all in `backend/.env`. The defaults are only
 meant for local use, so change them if you put this anywhere else.
